@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.20)
+﻿cmake_minimum_required(VERSION 3.20)
 project(PreyPredatorSimulation LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
@@ -6,16 +6,16 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(PreyPredatorSimulation
     src/main.cpp
-    src/olcPixelGameEngine.cpp
-    src/SimulationApp.cpp
-    src/SimulationApp.h
-    src/World.cpp
-    src/World.h
-    src/StatsTracker.cpp
-    src/StatsTracker.h
-    src/Genome.h
-    src/Random.h
-    src/SimulationConfig.h
+    src/olc_pixel_game_engine.cpp
+    src/simulation_app.cpp
+    src/simulation_app.h
+    src/world.cpp
+    src/world.h
+    src/stats_tracker.cpp
+    src/stats_tracker.h
+    src/genome.h
+    src/random.h
+    src/simulation_config.h
     external/olcPixelGameEngine.h
 )
 

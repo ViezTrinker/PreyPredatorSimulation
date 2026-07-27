@@ -1,11 +1,11 @@
 ﻿/**
- * @file StatsTracker.cpp
+ * @file stats_tracker.cpp
  * @brief Implementation of periodic population and genome average history sampling.
  */
 
-#include "StatsTracker.h"
+#include "stats_tracker.h"
 
-#include "World.h"
+#include "world.h"
 
 namespace Sim
 {

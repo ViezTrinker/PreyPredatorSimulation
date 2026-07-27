@@ -1,8 +1,8 @@
-﻿#ifndef STATSTRACKER_H
-#define STATSTRACKER_H
+﻿#ifndef STATS_TRACKER_H
+#define STATS_TRACKER_H
 
 /**
- * @file StatsTracker.h
+ * @file stats_tracker.h
  * @brief Time-series sampling of population counts and genome averages.
  */
 
@@ -10,8 +10,8 @@
 #include <string>
 #include <vector>
 
-#include "Genome.h"
-#include "SimulationConfig.h"
+#include "genome.h"
+#include "simulation_config.h"
 
 namespace Sim
 {
@@ -148,4 +148,4 @@ namespace Sim
 
 } // Sim
 
-#endif // STATSTRACKER_H
+#endif // STATS_TRACKER_H

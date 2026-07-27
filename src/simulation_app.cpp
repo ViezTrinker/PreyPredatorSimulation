@@ -1,15 +1,15 @@
 ﻿/**
- * @file SimulationApp.cpp
+ * @file simulation_app.cpp
  * @brief Implementation of rendering, user input, and the statistics UI panel.
  */
 
-#include "SimulationApp.h"
+#include "simulation_app.h"
 
 #include <algorithm>
 #include <iomanip>
 #include <sstream>
 
-#include "SimulationConfig.h"
+#include "simulation_config.h"
 
 namespace Sim
 {

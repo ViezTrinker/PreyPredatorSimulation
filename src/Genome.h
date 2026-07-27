@@ -2,14 +2,14 @@
 #define GENOME_H
 
 /**
- * @file Genome.h
+ * @file genome.h
  * @brief Heritable creature traits and mutation helpers.
  */
 
 #include <algorithm>
 #include <cmath>
 
-#include "Random.h"
+#include "random.h"
 
 namespace Sim
 {

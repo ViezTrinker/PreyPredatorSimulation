@@ -1,8 +1,8 @@
-﻿#ifndef SIMULATIONCONFIG_H
-#define SIMULATIONCONFIG_H
+﻿#ifndef SIMULATION_CONFIG_H
+#define SIMULATION_CONFIG_H
 
 /**
- * @file SimulationConfig.h
+ * @file simulation_config.h
  * @brief Global layout constants and default prey/predator simulation parameters.
  */
 
@@ -134,4 +134,4 @@ namespace Sim
 
 } // Sim
 
-#endif // SIMULATIONCONFIG_H
+#endif // SIMULATION_CONFIG_H

@@ -2,7 +2,7 @@
 #define RANDOM_H
 
 /**
- * @file Random.h
+ * @file random.h
  * @brief Thread-local pseudo-random number utilities for the simulation.
  */
 

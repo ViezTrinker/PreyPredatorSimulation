@@ -1,14 +1,14 @@
 ﻿/**
- * @file World.cpp
+ * @file world.cpp
  * @brief Implementation of simulation world updates, entity spawning, and toroidal movement logic.
  */
 
-#include "World.h"
+#include "world.h"
 
 #include <algorithm>
 #include <cmath>
 
-#include "Random.h"
+#include "random.h"
 
 namespace Sim
 {

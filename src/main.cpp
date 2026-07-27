@@ -1,11 +1,11 @@
-/**
+﻿/**
  * @file main.cpp
  * @brief Application entry point that creates and runs the prey/predator simulation.
  */
 
-#include "SimulationApp.h"
+#include "simulation_app.h"
 
-#include "SimulationConfig.h"
+#include "simulation_config.h"
 
 int main(void)
 {

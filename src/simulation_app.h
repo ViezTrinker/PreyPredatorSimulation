@@ -1,8 +1,8 @@
-﻿#ifndef SIMULATIONAPP_H
-#define SIMULATIONAPP_H
+﻿#ifndef SIMULATION_APP_H
+#define SIMULATION_APP_H
 
 /**
- * @file SimulationApp.h
+ * @file simulation_app.h
  * @brief PixelGameEngine application that renders the simulation and statistics UI.
  */
 
@@ -11,9 +11,9 @@
 #include <vector>
 
 #include "olcPixelGameEngine.h"
-#include "SimulationConfig.h"
-#include "StatsTracker.h"
-#include "World.h"
+#include "simulation_config.h"
+#include "stats_tracker.h"
+#include "world.h"
 
 namespace Sim
 {
@@ -118,4 +118,4 @@ namespace Sim
 
 } // Sim
 
-#endif // SIMULATIONAPP_H
+#endif // SIMULATION_APP_H

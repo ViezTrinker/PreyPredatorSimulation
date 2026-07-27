@@ -2,16 +2,16 @@
 #define WORLD_H
 
 /**
- * @file World.h
+ * @file world.h
  * @brief Simulation world state, entity types, and update logic.
  */
 
 #include <cstdint>
 #include <vector>
 
-#include "Genome.h"
+#include "genome.h"
 #include "olcPixelGameEngine.h"
-#include "SimulationConfig.h"
+#include "simulation_config.h"
 
 namespace Sim
 {
