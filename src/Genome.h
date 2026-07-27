@@ -76,7 +76,7 @@ namespace Sim
         static Genome RandomPrey(void)
         {
             Genome genome;
-            genome.sight = RandomFloat(25.0f, 100.0f);
+            genome.sight = RandomFloat(10.0f, 50.0f);
             genome.combat = RandomFloat(2.0f, 25.0f);
             genome.speed = RandomFloat(20.0f, 90.0f);
             genome.reproductionRate = RandomInt(1, 3);
@@ -91,7 +91,7 @@ namespace Sim
         static Genome RandomPredator(void)
         {
             Genome genome;
-            genome.sight = RandomFloat(40.0f, 130.0f);
+            genome.sight = RandomFloat(10.0f, 50.0f);
             genome.combat = RandomFloat(5.0f, 35.0f);
             genome.speed = RandomFloat(25.0f, 100.0f);
             genome.reproductionRate = RandomInt(1, 3);

@@ -303,7 +303,8 @@ namespace Sim
             {
                 bool shouldFlee = false;
                 olc::vf2d threatPos{};
-                float nearestThreatSq = sightSq;
+                const float fleeRadiusSq = PreyFleeRadius * PreyFleeRadius;
+                float nearestThreatSq = fleeRadiusSq;
 
                 for (const auto& predator : predators)
                 {

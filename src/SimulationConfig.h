@@ -39,6 +39,9 @@ namespace Sim
     /** @brief Seconds between population and stat history samples. */
     inline constexpr float StatsSampleInterval = 0.5f;
 
+    /** @brief Fixed world radius within which prey flee from predators. */
+    inline constexpr float PreyFleeRadius = 45.0f;
+
     /**
      * @brief Tunable parameters that control prey behavior and spawning.
      */
@@ -66,7 +69,7 @@ namespace Sim
         float mutationRate = 1.0f;
 
         /** @brief Speed multiplier applied while fleeing from predators. */
-        float fleeSpeedMultiplier = 2.0f;
+        float fleeSpeedMultiplier = 1.0f;
 
         /** @brief Prey only seek fruit when energy falls below this value. */
         float seekFoodThreshold = 65.0f;
@@ -108,7 +111,7 @@ namespace Sim
         float mutationRate = 0.12f;
 
         /** @brief Speed multiplier applied while patrolling without visible prey. */
-        float patrolSpeedMultiplier = 1.45f;
+        float patrolSpeedMultiplier = 1.0f;
 
         /** @brief Predators only hunt when energy falls below this value. */
         float seekPreyThreshold = 100.0f;
